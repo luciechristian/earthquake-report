@@ -23,3 +23,4 @@ The report includes:
 Cleaned and processed earthquake data
 Summary tables and/or visualizations (depending on your scripts)# earthquake-report
 # earthquake-report
+# earthquake-report
