@@ -21,4 +21,4 @@ A rendered HTML report:
 _site/index.html
 The report includes:
 Cleaned and processed earthquake data
-Summary tables and/or visualizations (depending on your scripts)
+Summary tables and/or visualizations (depending on your scripts)# earthquake-report
